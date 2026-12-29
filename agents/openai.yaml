@@ -1,4 +1,0 @@
-interface:
-  display_name: "HTML semántico"
-  short_description: "Ordena el HTML con etiquetas semánticas y accesibles"
-  default_prompt: "Usa $semantic-html para refactorizar este componente sin cambiar su diseño ni su comportamiento."
